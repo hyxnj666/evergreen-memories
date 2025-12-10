@@ -1,0 +1,5 @@
+{
+  "name": "Evergreen Memories",
+  "description": "A high-fidelity 3D interactive experience transitioning from a procedural Christmas tree to a galaxy of memories using React Three Fiber and Framer Motion.",
+  "requestFramePermissions": []
+}
